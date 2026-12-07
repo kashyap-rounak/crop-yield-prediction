@@ -1,0 +1,14 @@
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+matplotlib==3.11.2
+python-dotenv==1.2.2
+streamlit==1.65.0
+pytest==9.1.1
+notebook==7.6.6
+ipykernel==7.4.0
+black==26.12.0
+flake8==7.5.0
+flake8-pyproject==1.2.4

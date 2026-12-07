@@ -1,0 +1,11 @@
+data/
+models/*
+!models/.gitkeep
+results/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/

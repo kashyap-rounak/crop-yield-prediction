@@ -1,0 +1,13 @@
+Unnamed: 0,Area,Item,Year,average_rain_fall_mm_per_year,pesticides_tonnes,avg_temp,hg/ha_yield
+0,India,Rice,2000,1000,10,25,100
+1,India,Rice,2000,1000,10,26,120
+2,India,Rice,2001,1001,11,25,140
+3,India,Rice,2003,1002,12,26,160
+4,India,Wheat,2000,990,10,22,90
+5,India,Wheat,2001,,11,23,105
+6,Brazil,Rice,2000,999,9,25,180
+7,Brazil,Rice,2001,1000,9,24,170
+8,Peru,Maize,2000,995,9,23,80
+9,Peru,Maize,2001,99999,9999,75,99999
+10,Peru,Maize,2002,997,-5,25,82
+11,Brazil,Wheat,2002,1005,12,24,
